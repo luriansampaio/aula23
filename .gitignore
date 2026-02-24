@@ -1,0 +1,4 @@
+*.parquet
+
+#/VENV = se colocar maíusculo 
+#/venv
